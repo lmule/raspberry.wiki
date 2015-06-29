@@ -9,8 +9,13 @@
 >overscan_right=-30
 
 >overscan_top=-30
-overscan_bottom=-30
-hdmi_group=2
-hdmi_mode=4
-hdmi_drive=2
-config_hdmi_boost=4
+
+>overscan_bottom=-30
+
+>hdmi_group=2
+
+>hdmi_mode=4
+
+>hdmi_drive=2
+
+>config_hdmi_boost=4
